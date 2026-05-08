@@ -1,0 +1,171 @@
+Loaded bruteforce rows: 7058
+Loaded selector rows: 1272
+Buckets detected (sorted): [np.float64(1.0), np.float64(2.0), np.float64(4.0), np.float64(6.0), np.float64(8.0)]
+
+=== ORACLE VS BASELINE ACCURACY ===
+Num examples: 1272
+Baseline accuracy: 0.8954
+Oracle accuracy (any bucket correct): 0.9544
+Oracle - Baseline gap: 0.0590
+
+=== DISTRIBUTION OF #SUCCESSES ACROSS BUCKETS ===
+#success = 0: 58 examples (4.560%)
+#success = 1: 40 examples (3.145%)
+#success = 2: 33 examples (2.594%)
+#success = 3: 80 examples (6.289%)
+#success = 4: 132 examples (10.377%)
+#success = 5: 929 examples (73.035%)
+
+=== TOP 10 SUCCESS PATTERNS (pattern_str over buckets) ===
+Pattern 11111 : 929 examples (73.035%)
+Pattern 11110 : 65 examples (5.110%)
+Pattern 00000 : 58 examples (4.560%)
+Pattern 11100 : 40 examples (3.145%)
+Pattern 11101 : 31 examples (2.437%)
+Pattern 01111 : 17 examples (1.336%)
+Pattern 10000 : 17 examples (1.336%)
+Pattern 11000 : 10 examples (0.786%)
+Pattern 11011 : 10 examples (0.786%)
+Pattern 11010 : 9 examples (0.708%)
+
+=== PER-BUCKET ACCURACY ===
+Bucket 1.0: accuracy = 0.8978
+Bucket 2.0: accuracy = 0.9009
+Bucket 4.0: accuracy = 0.8868
+Bucket 6.0: accuracy = 0.8436
+Bucket 8.0: accuracy = 0.8097
+
+Random bucket (uniform over 5 buckets) expected accuracy: 0.8678
+Best fixed bucket: 2.0 with accuracy 0.9009
+
+=== PAIRWISE CORRELATION BETWEEN BUCKET SUCCESSES ===
+       1.0    2.0    4.0    6.0    8.0
+1.0  1.000  0.627  0.568  0.476  0.445
+2.0  0.627  1.000  0.637  0.531  0.496
+4.0  0.568  0.637  1.000  0.577  0.541
+6.0  0.476  0.531  0.577  1.000  0.613
+8.0  0.445  0.496  0.541  0.613  1.000
+
+=== CONDITIONAL ACCURACIES P(bucket_b=1 | bucket_a=1) ===
+P(bucket 2.0 correct | bucket 8.0 correct) = 0.973 (based on 1030 examples)
+P(bucket 4.0 correct | bucket 8.0 correct) = 0.970 (based on 1030 examples)
+P(bucket 2.0 correct | bucket 6.0 correct) = 0.969 (based on 1073 examples)
+P(bucket 2.0 correct | bucket 4.0 correct) = 0.969 (based on 1128 examples)
+P(bucket 4.0 correct | bucket 6.0 correct) = 0.966 (based on 1073 examples)
+P(bucket 2.0 correct | bucket 1.0 correct) = 0.964 (based on 1142 examples)
+P(bucket 1.0 correct | bucket 8.0 correct) = 0.963 (based on 1030 examples)
+P(bucket 1.0 correct | bucket 2.0 correct) = 0.961 (based on 1146 examples)
+P(bucket 1.0 correct | bucket 6.0 correct) = 0.960 (based on 1073 examples)
+P(bucket 1.0 correct | bucket 4.0 correct) = 0.959 (based on 1128 examples)
+P(bucket 4.0 correct | bucket 2.0 correct) = 0.954 (based on 1146 examples)
+P(bucket 6.0 correct | bucket 8.0 correct) = 0.951 (based on 1030 examples)
+P(bucket 4.0 correct | bucket 1.0 correct) = 0.947 (based on 1142 examples)
+P(bucket 6.0 correct | bucket 4.0 correct) = 0.918 (based on 1128 examples)
+P(bucket 8.0 correct | bucket 6.0 correct) = 0.913 (based on 1073 examples)
+P(bucket 6.0 correct | bucket 2.0 correct) = 0.908 (based on 1146 examples)
+P(bucket 6.0 correct | bucket 1.0 correct) = 0.902 (based on 1142 examples)
+P(bucket 8.0 correct | bucket 4.0 correct) = 0.886 (based on 1128 examples)
+P(bucket 8.0 correct | bucket 2.0 correct) = 0.874 (based on 1146 examples)
+P(bucket 8.0 correct | bucket 1.0 correct) = 0.869 (based on 1142 examples)
+
+=== SELECTOR ANALYSIS (KEEP/FIX/BREAK/KEEP-WRONG) ===
+Total examples with selector & bruteforce: 1253
+
+-- KEEP-CORRECT (baseline=1, selector=1) --
+Count: 1082 (86.353%)
+Top patterns (pattern_str):
+pattern_str
+11111    912
+11110     59
+11100     37
+11101     28
+01111      8
+11010      7
+11000      6
+11011      5
+01101      4
+10111      3
+
+Distribution of #successes across buckets:
+n_success
+1      4
+2      9
+3     54
+4    103
+5    912
+
+-- FIX (baseline=0, selector=1) --
+Count: 37 (2.953%)
+Top patterns (pattern_str):
+pattern_str
+11001    5
+01000    4
+01010    3
+11011    3
+11111    3
+11010    2
+11110    2
+10111    2
+10000    2
+10011    2
+
+Distribution of #successes across buckets:
+n_success
+1     6
+2     9
+3    11
+4     8
+5     3
+
+-- BREAK (baseline=1, selector=0) --
+Count: 39 (3.113%)
+Top patterns (pattern_str):
+pattern_str
+01111    7
+00111    5
+00110    4
+10111    3
+10000    3
+10100    2
+11101    2
+11100    2
+01100    1
+11110    1
+
+Distribution of #successes across buckets:
+n_success
+1     6
+2     8
+3    10
+4    14
+5     1
+
+-- KEEP-WRONG (baseline=0, selector=0) --
+Count: 95 (7.582%)
+Top patterns (pattern_str):
+pattern_str
+00000    58
+10000     9
+01000     4
+00001     4
+00010     3
+00100     3
+11000     3
+01011     2
+10100     1
+01111     1
+
+Distribution of #successes across buckets:
+n_success
+0    58
+1    23
+2     7
+3     5
+4     2
+
+=== ACCURACY SUMMARY (ON INTERSECTION SET) ===
+Baseline accuracy: 0.8947
+Selector accuracy: 0.8931
+Oracle accuracy:   0.9537
+Selector - Baseline: -0.0016
+Fraction of oracle gap recovered by selector: -0.027

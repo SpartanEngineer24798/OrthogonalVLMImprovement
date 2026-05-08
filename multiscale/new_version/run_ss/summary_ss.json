@@ -1,0 +1,21 @@
+{
+  "n_items": 1272,
+  "acc": 0.8529874213836478,
+  "baseline_acc": 0.8679245283018868,
+  "acc_delta_vs_baseline": -0.014937106918239018,
+  "selector_feature_latency_s_p50": 0.0024344089906662703,
+  "selector_feature_latency_s_p90": 0.0024589709413703528,
+  "selector_inference_latency_s_p50": 0.004931824514642358,
+  "selector_inference_latency_s_p90": 0.004971586773172021,
+  "model_latency_s_p50": 1.4145054928958416,
+  "model_latency_s_p90": 2.715580325573683,
+  "baseline_model_latency_s_p50": 1.6171375699341297,
+  "baseline_model_latency_s_p90": 1.7943080969154834,
+  "model_latency_delta_vs_baseline_s_p50": -0.24949621595442295,
+  "model_latency_delta_vs_baseline_s_p90": 1.0126100901514294,
+  "end_to_end_latency_s_p50": 1.4196768008114304,
+  "end_to_end_latency_s_p90": 2.7207076021411924,
+  "end_to_end_latency_delta_vs_baseline_s_p50": -0.24247756574186496,
+  "end_to_end_latency_delta_vs_baseline_s_p90": 1.01835652415175,
+  "arch_kind": "simple_mlp"
+}

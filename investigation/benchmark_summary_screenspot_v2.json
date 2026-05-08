@@ -1,0 +1,54 @@
+{
+  "total_samples": 7058,
+  "correct": 6148,
+  "errors": 910,
+  "accuracy": 0.8710682913006518,
+  "latency_avg_s": 1.5360689052353176,
+  "latency_p50_s": 1.481241974979639,
+  "latency_p95_s": 2.1477501725312322,
+  "avg_gpu_mem_MB": 8228.253273933391,
+  "oom_samples": 0,
+  "resolution_stats": {
+    "1.0mpx": {
+      "samples": 1464,
+      "correct": 1307,
+      "accuracy": 0.89275956284153,
+      "avg_latency": 1.203205383644831
+    },
+    "2.0mpx": {
+      "samples": 1731,
+      "correct": 1582,
+      "accuracy": 0.9139225880993646,
+      "avg_latency": 1.304346661350799
+    },
+    "4.0mpx": {
+      "samples": 1311,
+      "correct": 1152,
+      "accuracy": 0.8787185354691075,
+      "avg_latency": 1.5176771291511022
+    },
+    "6.0mpx": {
+      "samples": 1280,
+      "correct": 1082,
+      "accuracy": 0.8453125,
+      "avg_latency": 1.7614674697120791
+    },
+    "8.0mpx": {
+      "samples": 1272,
+      "correct": 1025,
+      "accuracy": 0.8058176100628931,
+      "avg_latency": 2.026654483606957
+    }
+  },
+  "notes": {
+    "mpx_buckets": [
+      1.0,
+      2.0,
+      4.0,
+      6.0,
+      8.0
+    ],
+    "model_path": "/share_1/users/eddie/models/Qwen2.5-VL-3B-UI-R1-E",
+    "dataset_name": "screenspot_v2"
+  }
+}

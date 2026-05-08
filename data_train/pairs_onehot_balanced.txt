@@ -1,0 +1,4 @@
+/share_1/users/eddie/data_creation/ground_truth/ui_vision/gt_uivsion_top_1_balanced_leeway_1.jsonl
+/share_1/users/eddie/data/ui-vision/images
+/share_1/users/eddie/data_creation/ground_truth/figma/gt_figma_top_1_balanced_leeway_1.jsonl
+/share_1/users/eddie/data/jedi/unpacked_images/figma400k

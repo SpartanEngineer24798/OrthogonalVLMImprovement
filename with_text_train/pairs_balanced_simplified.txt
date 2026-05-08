@@ -1,0 +1,8 @@
+/share_1/users/eddie/RESIZE_SELECTOR/data/ground_truth/data_with_text/balanced_no_leeway/uivision_label_balanced_simplified.jsonl
+/share_1/users/eddie/RESIZE_SELECTOR/data/ui-vision/images
+/share_1/users/eddie/RESIZE_SELECTOR/data/ground_truth/data_with_text/balanced_no_leeway/figma_label_balanced.jsonl
+/share_1/users/eddie/RESIZE_SELECTOR/data/jedi/unpacked_images/figma400k
+/share_1/users/eddie/RESIZE_SELECTOR/data/ground_truth/data_with_text/balanced_no_leeway/manual_label_balanced.jsonl
+/share_1/users/eddie/RESIZE_SELECTOR/data/manual/images
+/share_1/users/eddie/RESIZE_SELECTOR/data/ground_truth/data_with_text/balanced_no_leeway/manual2_label_balanced.jsonl
+/share_1/users/eddie/RESIZE_SELECTOR/data/manual2/mac_images

@@ -1,0 +1,8 @@
+/share_1/users/eddie/RESIZE_SELECTOR/data/ground_truth/ui_vision/gt_uivsion_balanced_leeway_1.jsonl
+/share_1/users/eddie/RESIZE_SELECTOR/data/ui-vision/images
+/share_1/users/eddie/RESIZE_SELECTOR/data/ground_truth/figma/gt_figma_balanced_leeway_1.jsonl
+/share_1/users/eddie/RESIZE_SELECTOR/data/jedi/unpacked_images/figma400k
+/share_1/users/eddie/RESIZE_SELECTOR/data/manual/inference/gt_manual.fixed.jsonl
+/share_1/users/eddie/RESIZE_SELECTOR/data/manual/images
+/share_1/users/eddie/RESIZE_SELECTOR/data/manual2/inference/gt_manual2.fixed.jsonl
+/share_1/users/eddie/RESIZE_SELECTOR/data/manual2/mac_images

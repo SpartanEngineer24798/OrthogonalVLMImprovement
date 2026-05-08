@@ -1,0 +1,5 @@
+python lookup.py --precomputed_jsonl /share_1/users/eddie/RESIZE_SELECTOR/multiscale/prediction_results/prediction_results_ss-ui-r1-multires.jsonl --image_root /share_1/users/eddie/RESIZE_SELECTOR/data/ss_data/images --selector_pt model.pt --test_name ss --output_dir .
+
+python lookup.py --precomputed_jsonl /share_1/users/eddie/RESIZE_SELECTOR/multiscale/prediction_results/prediction_results_ssv2-ui-r1-multires.jsonl --image_root /share_1/users/eddie/RESIZE_SELECTOR/data/ssv2_data/data --selector_pt model.pt --test_name ssv2 --output_dir .
+
+python lookup.py --precomputed_jsonl /share_1/users/eddie/RESIZE_SELECTOR/multiscale/prediction_results/prediction_results_ui-r1-multires.jsonl --image_root /share_1/users/eddie/RESIZE_SELECTOR/data/ss_pro_data/images --selector_pt model.pt --test_name ss_pro --output_dir .

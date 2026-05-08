@@ -1,0 +1,5 @@
+python multirun_same.py --model_path /share_1/users/eddie/models/Qwen2.5-VL-3B-UI-R1-E --image_path /share_1/users/eddie/RESIZE_SELECTOR/data/ss_pro_data/images --test_json /share_1/users/eddie/RESIZE_SELECTOR/data/ss_pro_data/annotations/combined.json --test_name fiverun_sspro --dataset_name screenspot_pro --num_trials 5 --output_dir /share_1/users/eddie/RESIZE_SELECTOR/multiscale/fiverun
+
+python multirun_same.py --model_path /share_1/users/eddie/models/Qwen2.5-VL-3B-UI-R1-E --image_path /share_1/users/eddie/RESIZE_SELECTOR/data/ssv2_data --test_json /share_1/users/eddie/RESIZE_SELECTOR/data/ssv2_data/samples.json --test_name fiverun_ssv2 --dataset_name screenspot_v2 --num_trials 5 --output_dir /share_1/users/eddie/RESIZE_SELECTOR/multiscale/fiverun
+
+python multirun_same.py --model_path /share_1/users/eddie/models/Qwen2.5-VL-3B-UI-R1-E --image_path /share_1/users/eddie/RESIZE_SELECTOR/data/ss_data --test_json /share_1/users/eddie/RESIZE_SELECTOR/data/ss_data/combined.json --test_name fiverun_ss --dataset_name screenspot --num_trials 5 --output_dir /share_1/users/eddie/RESIZE_SELECTOR/multiscale/fiverun

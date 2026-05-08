@@ -1,0 +1,225 @@
+
+==========================================================================================
+EXECUTIVE SUMMARY
+==========================================================================================
+Total samples analyzed: 31954
+Resized samples: 25962 (81.2%)
+Overall accuracy: 0.141
+
+Best accuracy: 0.479 at 8.0MP
+Most efficient: 8.0MP (best accuracy per compute)
+
+PERFORMANCE BY PIXEL BUCKET
+==========================================================================================
+Pixel Bucket            Count   Accuracy   Latency(s)   Tokens/s    GPU(MB)
+------------------------------------------------------------------------------------------
+[0.00MP, 2.00MP)         5992      0.116        0.499       60.2    17676.8
+[2.00MP, 4.00MP)         5992      0.001        0.500       59.9    17684.2
+[4.00MP, 6.00MP)         5992      0.075        0.504       59.5    17696.8
+[6.00MP, 8.00MP)         7986      0.060        0.513       58.5    17722.4
+[8.00MP, 10.00MP)        5992      0.479        0.517       58.1    17736.7
+Unknown                     0      0.000        0.000        0.0        0.0
+
+RESIZE-ONLY PERFORMANCE BY PIXEL BUCKET
+==========================================================================================
+Pixel Bucket            Count   Accuracy   Latency(s)   Tokens/s    GPU(MB)
+------------------------------------------------------------------------------------------
+[0.00MP, 2.00MP)         5992      0.116        0.499       60.2    17676.8
+[2.00MP, 4.00MP)         5992      0.001        0.500       59.9    17684.2
+[4.00MP, 6.00MP)         1994      0.188        0.507       58.9    17704.4
+[6.00MP, 8.00MP)         5992      0.039        0.514       58.4    17727.9
+[8.00MP, 10.00MP)        5992      0.479        0.517       58.1    17736.7
+Unknown                     0      0.000        0.000        0.0        0.0
+
+NO-RESIZE PERFORMANCE BY PIXEL BUCKET
+==========================================================================================
+Pixel Bucket            Count   Accuracy   Latency(s)   Tokens/s    GPU(MB)
+------------------------------------------------------------------------------------------
+[0.00MP, 2.00MP)            0      0.000        0.000        0.0        0.0
+[2.00MP, 4.00MP)            0      0.000        0.000        0.0        0.0
+[4.00MP, 6.00MP)         3998      0.019        0.503       59.8    17693.0
+[6.00MP, 8.00MP)         1994      0.123        0.508       59.0    17705.7
+[8.00MP, 10.00MP)           0      0.000        0.000        0.0        0.0
+Unknown                     0      0.000        0.000        0.0        0.0
+
+RESIZE IMPACT ANALYSIS
+==========================================================================================
+
+UPSCALING (Lower → Higher Resolution)
+------------------------------------------------------------------------------------------
+Resize Direction        Count   Δ Accuracy   Δ Latency(s)   Δ Tokens/s
+------------------------------------------------------------------------------------------
+4MP→6MP                  3998       -0.095         +0.005         -0.8
+4MP→8MP                  3998       +0.329         +0.009         -1.2
+6MP→8MP                  1994       +0.364         +0.013         -1.1
+
+DOWNSCALING (Higher → Lower Resolution)
+------------------------------------------------------------------------------------------
+Resize Direction        Count   Δ Accuracy   Δ Latency(s)   Δ Tokens/s
+------------------------------------------------------------------------------------------
+4MP→1MP                  3998       -0.024         -0.009         +1.2
+4MP→2MP                  3998       -0.114         -0.006         +0.7
+6MP→1MP                  1994       -0.017         -0.006         +0.6
+6MP→2MP                  1994       -0.183         -0.007         +0.5
+6MP→4MP                  1994       +0.005         -0.007         +0.5
+
+SUMMARY:
+Upscaling operations: 3 resize patterns
+Downscaling operations: 5 resize patterns
+
+LOCALIZATION ERROR ANALYSIS
+==========================================================================================
+
+ABSOLUTE PIXEL ERROR - ALL PREDICTIONS
+Pixel Bucket            Count   Avg Error(px)    Median Error      Std Dev
+------------------------------------------------------------------------------------------
+[0.00MP, 2.00MP)         5992           330.2           170.6        353.8
+[2.00MP, 4.00MP)         5992             5.4             0.0         68.4
+[4.00MP, 6.00MP)         5992           246.0             0.0        451.8
+[6.00MP, 8.00MP)         7986           350.1             8.0        553.2
+[8.00MP, 10.00MP)        5992           506.3           103.2        869.5
+
+ABSOLUTE PIXEL ERROR - INCORRECT PREDICTIONS ONLY
+Pixel Bucket            Count   Avg Error(px)    Median Error      Std Dev
+------------------------------------------------------------------------------------------
+[0.00MP, 2.00MP)         5296           369.3           234.7        357.8
+[2.00MP, 4.00MP)         5985             5.4             0.0         68.4
+[4.00MP, 6.00MP)         5540           261.1             0.0        466.1
+[6.00MP, 8.00MP)         7507           366.9             0.0        565.9
+[8.00MP, 10.00MP)        3123           910.9           351.8       1044.4
+
+NORMALIZED ERROR RATIO (ERROR/IMAGE_DIMENSION) - ALL PREDICTIONS
+Pixel Bucket            Count     Avg Ratio %  Median Ratio %    Std Dev %
+------------------------------------------------------------------------------------------
+[0.00MP, 2.00MP)         5992           21.68           11.20        23.20
+[2.00MP, 4.00MP)         5992            0.25            0.00         3.17
+[4.00MP, 6.00MP)         5992            8.35            0.00        15.35
+[6.00MP, 8.00MP)         7986            9.78            0.22        15.41
+[8.00MP, 10.00MP)        5992           11.77            2.40        20.21
+
+NORMALIZED ERROR RATIO (%) - INCORRECT PREDICTIONS ONLY
+Pixel Bucket            Count     Avg Ratio %  Median Ratio %    Std Dev %
+------------------------------------------------------------------------------------------
+[0.00MP, 2.00MP)         5296           24.25           15.42        23.46
+[2.00MP, 4.00MP)         5985            0.25            0.00         3.17
+[4.00MP, 6.00MP)         5540            8.84            0.00        15.79
+[6.00MP, 8.00MP)         7507           10.25            0.00        15.76
+[8.00MP, 10.00MP)        3123           21.18            8.28        24.27
+
+SCALING LAWS ANALYSIS
+==========================================================================================
+Latency scaling: 0.496 × (megapixels)^0.02
+Memory scaling:  17669.7 × (megapixels)^0.00
+
+Interpretation:
+- Latency shows sublinear scaling (exponent=0.02)
+
+ILLUSTRATIVE EXAMPLES FOR MANUAL VERIFICATION
+==========================================================================================
+
+Bucket: [0.00MP, 2.00MP)
+------------------------------------------------------------
+  Example 1: unknown
+    Result: ✗ INCORRECT
+    Original: 4.0MP → Resized: 1.0MP (Resized: YES)
+    Error: 1446.3 pixels
+    Latency: 0.469s
+
+  Example 2: unknown
+    Result: ✗ INCORRECT
+    Original: 4.0MP → Resized: 1.0MP (Resized: YES)
+    Error: 168.1 pixels
+    Latency: 0.451s
+
+  Example 3: unknown
+    Result: ✓ CORRECT
+    Original: 4.0MP → Resized: 1.0MP (Resized: YES)
+    Error: 0.5 pixels
+    Latency: 0.456s
+
+
+Bucket: [2.00MP, 4.00MP)
+------------------------------------------------------------
+  Example 1: unknown
+    Result: ✗ INCORRECT
+    Original: 4.0MP → Resized: 2.0MP (Resized: YES)
+    Error: 1432.9 pixels
+    Latency: 0.457s
+
+  Example 2: unknown
+    Result: ✗ INCORRECT
+    Original: 4.0MP → Resized: 2.0MP (Resized: YES)
+    Error: 0.0 pixels
+    Latency: 0.522s
+
+  Example 3: unknown
+    Result: ✓ CORRECT
+    Original: 4.0MP → Resized: 2.0MP (Resized: YES)
+    Error: 5.8 pixels
+    Latency: 0.541s
+
+
+Bucket: [4.00MP, 6.00MP)
+------------------------------------------------------------
+  Example 1: unknown
+    Result: ✗ INCORRECT
+    Original: 4.0MP → Resized: 4.0MP (Resized: NO)
+    Error: 2477.9 pixels
+    Latency: 0.549s
+
+  Example 2: unknown
+    Result: ✗ INCORRECT
+    Original: 4.0MP → Resized: 4.0MP (Resized: NO)
+    Error: 0.0 pixels
+    Latency: 0.463s
+
+  Example 3: unknown
+    Result: ✓ CORRECT
+    Original: 6.0MP → Resized: 4.0MP (Resized: YES)
+    Error: 1.0 pixels
+    Latency: 0.487s
+
+
+Bucket: [6.00MP, 8.00MP)
+------------------------------------------------------------
+  Example 1: unknown
+    Result: ✗ INCORRECT
+    Original: 4.0MP → Resized: 6.0MP (Resized: YES)
+    Error: 3295.9 pixels
+    Latency: 0.532s
+
+  Example 2: unknown
+    Result: ✗ INCORRECT
+    Original: 6.0MP → Resized: 6.0MP (Resized: YES)
+    Error: 0.0 pixels
+    Latency: 0.499s
+
+  Example 3: unknown
+    Result: ✓ CORRECT
+    Original: 6.0MP → Resized: 6.0MP (Resized: NO)
+    Error: 0.5 pixels
+    Latency: 0.560s
+
+
+Bucket: [8.00MP, 10.00MP)
+------------------------------------------------------------
+  Example 1: unknown
+    Result: ✗ INCORRECT
+    Original: 4.0MP → Resized: 8.0MP (Resized: YES)
+    Error: 4157.1 pixels
+    Latency: 0.451s
+
+  Example 2: unknown
+    Result: ✗ INCORRECT
+    Original: 4.0MP → Resized: 8.0MP (Resized: YES)
+    Error: 0.0 pixels
+    Latency: 0.541s
+
+  Example 3: unknown
+    Result: ✓ CORRECT
+    Original: 4.0MP → Resized: 8.0MP (Resized: YES)
+    Error: 0.5 pixels
+    Latency: 0.499s
+
+Total examples selected: 15
+==========================================================================================

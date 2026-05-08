@@ -1,0 +1,28 @@
+{
+  "total_samples": 20434,
+  "correct": 1755,
+  "errors": 18681,
+  "accuracy": 0.08588626798473133,
+  "latency_avg_s": 0.7461530485711534,
+  "latency_p50_s": 0.4451045259629609,
+  "latency_p95_s": 2.3399078557267785,
+  "avg_tokens_per_s": 0.0,
+  "avg_gpu_mem_MB": 49152.28854998868,
+  "avg_cpu_mem_MB": -30.25257536458843,
+  "oom_samples": 0,
+  "notes": {
+    "mpx_buckets": [
+      1.0,
+      2.0,
+      4.0,
+      6.0,
+      8.0
+    ],
+    "model_path": "/share_1/users/eddie/models/Qwen2.5-VL-3B-Instruct",
+    "test_name": "groundui",
+    "dataset_name": "groundui",
+    "balanced": true,
+    "max_elements_per_resolution": 1000,
+    "batch_size": 32
+  }
+}

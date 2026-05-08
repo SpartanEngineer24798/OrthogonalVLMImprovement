@@ -1,0 +1,28 @@
+{
+  "total_samples": 31954,
+  "correct": 4503,
+  "errors": 27459,
+  "accuracy": 0.1409213244038305,
+  "latency_avg_s": 0.5068974233399706,
+  "latency_p50_s": 0.4988425250048749,
+  "latency_p95_s": 0.5592484856024384,
+  "avg_tokens_per_s": 0.0,
+  "avg_gpu_mem_MB": 17704.55820580219,
+  "avg_cpu_mem_MB": 0.20598555736371033,
+  "oom_samples": 0,
+  "notes": {
+    "mpx_buckets": [
+      1.0,
+      2.0,
+      4.0,
+      6.0,
+      8.0
+    ],
+    "model_path": "/share_1/users/eddie/models/Qwen2.5-VL-3B-UI-R1-E",
+    "test_name": "osatlas",
+    "dataset_name": "groundui",
+    "balanced": false,
+    "max_elements_per_resolution": null,
+    "batch_size": 8
+  }
+}

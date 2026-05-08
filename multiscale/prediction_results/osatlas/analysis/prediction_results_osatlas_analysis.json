@@ -1,0 +1,60 @@
+{
+  "total_samples": 31954,
+  "buckets": {
+    "[0.00MP, 2.00MP)": {
+      "count": 5992,
+      "accuracy": 0.11615487316421896,
+      "avg_latency": 0.4986125175255948,
+      "avg_tokens_per_s": 60.220620788991596,
+      "avg_gpu_mem": 17676.826623241795,
+      "avg_cpu_mem": 0.27461876251668893,
+      "avg_dist_error": 330.1929341786934,
+      "avg_text_tokens": 10374.625
+    },
+    "[2.00MP, 4.00MP)": {
+      "count": 5992,
+      "accuracy": 0.0011682242990654205,
+      "avg_latency": 0.5001958554715484,
+      "avg_tokens_per_s": 59.89217144887067,
+      "avg_gpu_mem": 17684.229979490883,
+      "avg_cpu_mem": 0.13730938125834447,
+      "avg_dist_error": 5.417268806452046,
+      "avg_text_tokens": 10374.627002670228
+    },
+    "[4.00MP, 6.00MP)": {
+      "count": 5992,
+      "accuracy": 0.07543391188251002,
+      "avg_latency": 0.5040748835021908,
+      "avg_tokens_per_s": 59.48312391529416,
+      "avg_gpu_mem": 17696.75391415442,
+      "avg_cpu_mem": 0.13730938125834447,
+      "avg_dist_error": 246.00468536457885,
+      "avg_text_tokens": 10374.828771695595
+    },
+    "[6.00MP, 8.00MP)": {
+      "count": 7986,
+      "accuracy": 0.059979964938642626,
+      "avg_latency": 0.5127035688287,
+      "avg_tokens_per_s": 58.522420840060164,
+      "avg_gpu_mem": 17722.377776832112,
+      "avg_cpu_mem": 0.3090750610443276,
+      "avg_dist_error": 350.0650932822358,
+      "avg_text_tokens": 10372.013398447283
+    },
+    "[8.00MP, 10.00MP)": {
+      "count": 5992,
+      "accuracy": 0.4788050734312417,
+      "avg_latency": 0.5169681394852156,
+      "avg_tokens_per_s": 58.068897706852795,
+      "avg_gpu_mem": 17736.672791260742,
+      "avg_cpu_mem": 0.13730938125834447,
+      "avg_dist_error": 506.2672721460743,
+      "avg_text_tokens": 10375.354639519359
+    }
+  },
+  "resize_impact": {},
+  "summary": {
+    "overall_accuracy": 0.1409213244038305,
+    "total_resized": 25962
+  }
+}

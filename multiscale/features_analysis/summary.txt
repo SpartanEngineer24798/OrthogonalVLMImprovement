@@ -1,0 +1,68 @@
+FEATURE IMPORTANCE ANALYSIS SUMMARY
+==================================================
+
+Total features analyzed: 42
+Cross-validation folds: 5
+
+TOP 15 FEATURES (Combined Ranking):
+----------------------------------------
+ 1. width                           70.49
+ 2. hf_ratio                        67.58
+ 3. spectral_entropy                60.70
+ 4. sr_width                        56.47
+ 5. grad_mean                       40.70
+ 6. grad_var                        38.84
+ 7. uig_label_entropy               30.87
+ 8. megapixels                      29.46
+ 9. orient_bin_5                    29.39
+10. orient_bin_3                    29.09
+11. uig_comp_size_std               28.59
+12. uig_total_edges                 25.49
+13. edge_frac_t2                    25.38
+14. edge_frac_t1                    24.49
+15. preprocess_latency_ms           23.30
+
+
+LASSO SELECTED FEATURES (>50% of folds):
+----------------------------------------
+aspect_ratio                   5/5 folds
+dyn_range                      5/5 folds
+edge_frac_t1                   5/5 folds
+edge_frac_t2                   5/5 folds
+grad_mean                      5/5 folds
+grad_var                       5/5 folds
+height                         5/5 folds
+hf_ratio                       5/5 folds
+img_entropy                    5/5 folds
+img_std                        5/5 folds
+megapixels                     5/5 folds
+orient_bin_0                   5/5 folds
+orient_bin_1                   5/5 folds
+orient_bin_2                   5/5 folds
+orient_bin_3                   5/5 folds
+orient_bin_4                   5/5 folds
+orient_bin_5                   5/5 folds
+orient_bin_6                   5/5 folds
+orient_bin_7                   5/5 folds
+preprocess_latency_ms          5/5 folds
+spectral_entropy               5/5 folds
+sr_aspect_ratio                5/5 folds
+sr_height                      5/5 folds
+sr_megapixels                  5/5 folds
+sr_width                       5/5 folds
+uig_comp_size_mean             5/5 folds
+uig_comp_size_p90              5/5 folds
+uig_comp_size_std              5/5 folds
+uig_edge_cut_frac              5/5 folds
+uig_edge_cuts                  5/5 folds
+uig_label_entropy              5/5 folds
+uig_largest_comp_frac          5/5 folds
+uig_largest_comp_size_patches  5/5 folds
+uig_merge_frac                 5/5 folds
+uig_merged_edges               5/5 folds
+uig_num_components             5/5 folds
+uig_singleton_frac             5/5 folds
+uig_total_edges                5/5 folds
+width                          5/5 folds
+
+Total stable features: 39

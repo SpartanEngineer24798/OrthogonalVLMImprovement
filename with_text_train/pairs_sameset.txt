@@ -1,0 +1,6 @@
+/share_1/users/eddie/RESIZE_SELECTOR/multiscale/prediction_results/ss.jsonl
+/share_1/users/eddie/RESIZE_SELECTOR/data/ss_data/images
+/share_1/users/eddie/RESIZE_SELECTOR/multiscale/prediction_results/ssv2.jsonl
+/share_1/users/eddie/RESIZE_SELECTOR/data/ssv2_data/data
+/share_1/users/eddie/RESIZE_SELECTOR/multiscale/prediction_results/sspro.jsonl
+/share_1/users/eddie/RESIZE_SELECTOR/data/ss_pro_data/images
